@@ -1,0 +1,11 @@
+{
+  "format": 4,
+  "name": "online-gradle",
+  "description": "Allows you to use build.gradle files which are not located on your system",
+  "topics": [
+    "gradle",
+    "gradle-plugin",
+    "java",
+    "java-8"
+  ]
+}
