@@ -2,7 +2,7 @@
 
 Archives containing JAR files are available as [releases](https://github.com/intisy/online-gradle/releases).
 
-## What is Online Gradle?
+## What is online-gradle?
 
 Online Gradle allows you to use build.gradle files which are not located on your system, so you can share and reuse your code snippets
 
@@ -12,7 +12,7 @@ Using the plugins DSL:
 
 ```groovy
 plugins {
-    id "io.github.intisy.online-gradle" version "1.7.2"
+    id "io.github.intisy.online-gradle" version "1.0.0"
 }
 ```
 
@@ -26,7 +26,7 @@ buildscript {
         }
     }
     dependencies {
-        classpath "io.github.intisy.online-gradle:1.7.2"
+        classpath "io.github.intisy.online-gradle:1.0.0"
     }
 }
 
